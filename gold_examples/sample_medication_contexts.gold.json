@@ -1,0 +1,11 @@
+{
+  "active_symptoms": ["knee pain"],
+  "denied_symptoms": ["subjective fever"],
+  "current_medications": ["Avodart"],
+  "conditional_medication_recommendations": ["Ibuprofen"],
+  "treatment_classes": ["Anti-inflammatory medication"],
+  "provisional_diagnosis": ["transient synovitis"],
+  "differential_considerations": ["septic arthritis"],
+  "investigations_advised": ["x-ray"],
+  "follow_up_instructions": ["Return urgently if a high fever or red hot swollen joint develops."]
+}

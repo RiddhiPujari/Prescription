@@ -1,0 +1,21 @@
+{
+  "knee pain": ["knee pain", "joint pain"],
+  "shortness of breath": ["short of breath", "difficulty breathing", "hard to breathe", "deep breath", "laboured breathing", "laborious"],
+  "fatigue": ["tired", "run down", "fatigue", "weak", "weakness", "rough go"],
+  "reduced appetite": ["haven't been eating", "have not been eating", "didn't eat much", "not hungry", "reduced appetite", "not eating much"],
+  "reduced sense of taste": ["couldn't taste", "could not taste", "loss of taste", "can't taste", "cannot taste"],
+  "reduced sense of smell": ["can't smell", "cannot smell", "not able to smell", "loss of smell", "sense of smell"],
+  "subjective fever": ["felt hot", "felt warm", "fever", "feverish", "temperature"],
+  "cough": ["cough", "coughing"],
+  "sore throat": ["sore throat", "throat hurts"],
+  "runny nose": ["runny nose", "congestion", "stuffy nose"],
+  "headache": ["headache", "headaches"],
+  "nausea": ["nausea", "nauseous"],
+  "vomiting": ["vomiting", "vomit"],
+  "chest pain": ["chest pain"],
+  "palpitations": ["heart beating fast", "heart racing", "palpitations"],
+  "abdominal pain": ["pain in your belly", "belly pain", "abdominal pain", "stomach pain"],
+  "urinary symptoms": ["urinary symptoms", "urinating", "urination", "urine"],
+  "muscle aches": ["muscle aches", "achy", "body aches"],
+  "numbness or tingling": ["numbness", "tingling"]
+}

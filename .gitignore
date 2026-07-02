@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+output/*
+!output/.gitkeep
+sample_outputs/*.docx
+sample_outputs/*.json

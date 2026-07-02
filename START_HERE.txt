@@ -1,0 +1,26 @@
+CLINICAL CONSULTATION EXTRACTOR v4
+
+1. Extract this project to a short path, for example C:\cex4
+2. Open C:\cex4 in VS Code.
+3. In Git Bash run:
+
+   cd /c/cex4
+   python -m venv .venv
+   source .venv/Scripts/activate
+   pip install -r requirements.txt
+
+4. First safety test without downloading the biomedical model:
+
+   python main.py --file input_transcripts/sample_medication_contexts.txt --no-model
+
+5. Run with the optional biomedical NER model:
+
+   python main.py --file input_transcripts/sample_medication_contexts.txt
+
+6. Put your speaker-labelled transcript in input_transcripts/ and run:
+
+   python main.py --file input_transcripts/your_transcript.txt
+
+Outputs are saved in output/<transcript-name>_<date-time>/.
+
+IMPORTANT: This tool is for documentation support. A qualified clinician must review every output before clinical use.

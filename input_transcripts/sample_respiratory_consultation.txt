@@ -1,0 +1,10 @@
+Dr: What brings you in today?
+P: For the last two days I have been short of breath and very tired. I have not been eating much and I could not taste breakfast.
+Dr: Do you have chest pain?
+P: No, no chest pain.
+Dr: Any cough?
+P: I maybe could be starting a dry cough.
+Dr: Do you have any medical conditions?
+P: I have reflux and an enlarged prostate. I take Avodart.
+Dr: We cannot rule out COVID yet. We will do a chest x-ray and a COVID swab.
+Dr: If you go home, self-isolate until results are available in 24 to 48 hours.
